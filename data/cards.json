@@ -1,0 +1,32 @@
+[
+  {
+    "cardId": "001",
+    "name": "Fire Dragon",
+    "set": "Base Set",
+    "type": "Creature",
+    "rarity": "Rare",
+    "attack": 80,
+    "defense": 60,
+    "description": "A fearsome dragon that breathes scorching flames."
+  },
+  {
+    "cardId": "002",
+    "name": "Forest Sprite",
+    "set": "Base Set",
+    "type": "Creature",
+    "rarity": "Common",
+    "attack": 30,
+    "defense": 40,
+    "description": "A gentle spirit that protects the ancient woods."
+  },
+  {
+    "cardId": "003",
+    "name": "Lightning Bolt",
+    "set": "Expansion 1",
+    "type": "Spell",
+    "rarity": "Uncommon",
+    "attack": 50,
+    "defense": 0,
+    "description": "Strike an enemy with a bolt of pure lightning."
+  }
+]
